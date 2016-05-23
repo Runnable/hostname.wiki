@@ -21,7 +21,7 @@ Rules of the instance name:
       * dashes -2 (-2 isolated)
       * staging -7
       * shorthash -6
-    * {{username}} +up to 39 
+    * {{username}} up to 39
 
 
 External rules that affect this:
