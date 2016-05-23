@@ -14,9 +14,9 @@ Rules of the instance name:
 * Should not start with -
 * Should not contain --
 * Names can only be long
-* * -staging- 9
-* * -{{username}} up to 40 (1 + 39) 
-* * shorthash-- (~6 + 2)
+  * * -staging- 9
+  * * -{{username}} up to 40 (1 + 39) 
+  * * shorthash-- (~6 + 2)
 
 
 External rules that affect this:
