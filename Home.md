@@ -13,10 +13,15 @@ What are the limitations to our url scheme?
 Rules of the instance name:
 * Should not start with -
 * Should not contain --
-* Names can only be long
-  * -staging- 9
-  * -{{username}} up to 40 (1 + 39) 
-  * shorthash-- (~6 + 2)
+* Contains the parentShortHash when isolated
+* Contains the branch name when auto-forked {{branchName}}-{{instanceName}}
+* instance names length is restricted due to subdomain rules
+  * 63 characters max
+    * 17 used statically
+      * dashes -2 (-2 isolated)
+      * staging -7
+      * shorthash -6
+    * {{username}} +up to 39 
 
 
 External rules that affect this:
