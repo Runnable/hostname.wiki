@@ -30,4 +30,4 @@ External rules that affect this:
 
 Internal rules that affect urls
 * isolated urls look like that because the actual name of the instance contains the parent shortHash
-* Navi looks at the url from the referrer to determine where to go.  It checks specifically for --
+* Charon and Navi look at the url from the referrer to determine where to go.  It checks specifically for --
