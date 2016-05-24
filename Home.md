@@ -25,7 +25,7 @@ Rules of the instance name:
 
 
 External rules that affect this:
-* Each subdomain must be 63 characters or less in length
+* [Each subdomain must be 63 characters or less in length](https://en.wikipedia.org/wiki/Subdomain)
 * Github usernames can be a maximum of 39
 
 Internal rules that affect urls
