@@ -18,7 +18,7 @@ Rules of the instance name:
 * instance names length is restricted due to subdomain rules
   * 63 characters max
     * 17 used statically
-      * dashes -2 (-1 direct, -2 isolated)
+      * dashes -2 (-3 direct, -4 isolated)
       * staging -7
       * shorthash -6
     * {{username}} up to 39
